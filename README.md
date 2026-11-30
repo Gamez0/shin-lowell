@@ -10,4 +10,6 @@
 - [서비스 기획 및 경쟁 서비스 조사](https://app.notion.com/p/425007a4506e81e89a29f955099ff3f2)
 - [홈 화면 디자인](https://www.figma.com/design/ng7kJblC3mcZx0hbfx46AC)
 
-[WORKFLOW.md](WORKFLOW.md)는 Symphony 호스트 검증용 초안입니다. SL-10에서 호스트의 Linear 프로젝트 필터와 Figma·Notion 연결을 확인한 뒤 활성화합니다. 제품 구현은 독립적인 기획·디자인 검토를 통과한 뒤 시작합니다.
+## IT 운영
+
+Linear P-SL-3에서 업무를 관리하고, 필요한 작업은 Codex에서 이슈 단위로 직접 실행합니다. 작업자는 산출물 링크와 검증 결과를 이슈에 남겨 검토를 요청하고, 별도 검토자가 승인합니다. 제품 구현은 기획·디자인 독립 검토를 통과한 뒤 시작합니다.
