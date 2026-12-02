@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>관리자 | 신로웰 자산운용</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./admin.js"></script>
+</head>
+<body>
+<header><div class="wrap header"><a class="brand" href="./">신로웰 자산운용</a></div></header>
+<main class="wrap section narrow">
+<h1>관리자 로그인</h1>
+<p id="admin-status" role="status">관리자 연결 설정을 확인하는 중입니다.</p>
+<form id="login" hidden>
+<p><label for="email">이메일</label><input id="email" name="email" type="email" autocomplete="username" required></p>
+<p><label for="password">비밀번호</label><input id="password" name="password" type="password" autocomplete="current-password" required></p>
+<button type="submit">로그인</button>
+</form>
+<section id="private-reports" hidden>
+<button id="logout" type="button">로그아웃</button>
+<h2>비공개 보고서</h2>
+<ul id="report-list"></ul>
+</section>
+</main>
+</body>
+</html>
