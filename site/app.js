@@ -1,3 +1,5 @@
+import { mountArchive } from './archive.js'
+
 const main = document.querySelector('main')
 const menus = [...document.querySelectorAll('nav a')]
 let data
@@ -33,7 +35,7 @@ function home() {
 }
 function reports() {
   const { report } = data
-  return section('운용보고서', `${notice}<label for="fund-filter">펀드</label><select id="fund-filter"><option value="">전체</option>${data.funds.map(f => `<option value="${f.id}">${f.name}</option>`).join('')}</select><label for="report-date">보고서 날짜</label><input id="report-date" type="date"><div id="report-results" aria-live="polite"><p><a href="#report/${report.id}">${report.date} ${report.session} · ${report.title}</a></p></div><p><a href="#trades">매매 기록 보기 →</a></p>`)
+  return section('운용보고서', `<section><h2>공개 승인 보고서</h2><div id="published-archive"><p>공개 보고서 연동 준비 중입니다.</p></div></section><h2>예시 보고서</h2>${notice}<label for="fund-filter">펀드</label><select id="fund-filter"><option value="">전체</option>${data.funds.map(f => `<option value="${f.id}">${f.name}</option>`).join('')}</select><label for="report-date">보고서 날짜</label><input id="report-date" type="date"><div id="report-results" aria-live="polite"><p><a href="#report/${report.id}">${report.date} ${report.session} · ${report.title}</a></p></div><p><a href="#trades">매매 기록 보기 →</a></p>`)
 }
 function render() {
   if (!data) return
@@ -58,6 +60,7 @@ function render() {
   menus.forEach(a => a.hash === '#' + active ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'))
   document.title = `${main.querySelector('h1').textContent} | 신로웰 자산운용`
   if (route === 'reports') {
+    mountArchive(document.querySelector('#published-archive'))
     const filter = document.querySelector('#fund-filter')
     const date = document.querySelector('#report-date')
     const results = document.querySelector('#report-results')
