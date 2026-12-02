@@ -40,7 +40,7 @@ function reports() {
 function render() {
   if (!data) return
   if (location.hash === '#content') return
-  const [route = 'home', id] = location.hash.slice(1).split('/')
+  const [route, id] = (location.hash.slice(1) || 'home').split('/')
   const fund = data.funds.find(item => item.id === id)
   const { report } = data
   const missing = () => section('페이지를 찾을 수 없습니다', '<p><a href="#home">운용 현황으로 돌아가기</a></p>')
